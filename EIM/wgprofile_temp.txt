@@ -1,0 +1,12 @@
+ns	1.45
+nf	3.45
+nc	1.45
+na	3.45 // min wavelength
+nab	3.45 // min wavelength
+w	0.38
+h	0.24
+d	0.21
+hc	1.0
+lambda_min	1.555 // min wavelength
+lambda_max	1.59 // max wavelength
+lambda_SweepNum	500 // number

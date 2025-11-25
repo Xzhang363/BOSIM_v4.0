@@ -1,0 +1,27 @@
+# 编译后的Python文件
+*.pyc
+
+# 缓存目录
+__pycache__/
+
+# 虚拟环境目录
+venv/
+
+# 日志文件
+*.log
+
+# 临时文件
+*.tmp
+
+# 测试报告文件
+*.xml
+
+# 忽略pdf输出文件
+*.pdf
+# 忽略 Demo 脚本
+Demo.py
+data/MZ/PN-MZI/spectrum.h5
+data/MZ/Bell-4mm-40G/spectrum.h5
+debug_script.py
+*.h5
+.qoder

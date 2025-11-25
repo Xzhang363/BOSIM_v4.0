@@ -1,0 +1,18 @@
+ns	1.45
+nf	3.448773705079979
+nc	1.45
+w	0.5
+h	0.22
+d	0.13
+hc	1.0
+lambda_min	1.53 // min wavelength
+lambda_max	1.57 // max wavelength
+lambda_SweepNum	1000 // number
+devtype horizontal
+npratio	1.0 // offset
+pdwidth_min	1e-06 // min wavelength
+pdwidth_max	0.10691405888427642 // max depletion width
+pdwidth_SweepNum	100 // number
+na	3.45 // min wavelength
+nab	3.45 // min wavelength
+offset	0.0 // offset
