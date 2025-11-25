@@ -5,23 +5,27 @@
 #* File Developer:   Xuanqi Chen (HKUST) 
 #*                   
 #* Software:         BOSIM Basic Optical Switch Integration Model 
-#* Software Version: 3.0 
-#* Author:           Xuanqi Chen (HKUST),  Jiang Xu (HKUST) 
+#* Software Version: 4.0 
+#* Author:           Xuanqi Chen (HKUST),  Jiang Xu (HKUST(GZ)) 
 #*                   
-#* Past Members:     
+#* Past Members:     Xianqing Zhang (HKUST(GZ)), Yuxiang Fu (HKUST), Yi-Shing Chang (Intel), Jun Feng (HKUST), Jiaxu Zhang (HKUST), Shixi Chen (HKUST)
 #*                   
-#* Website:          https://eexu.home.ece.ust.hk/ 
+#* Website:          https://personal.hkust-gz.edu.cn/jiangxu/BOSIM.html
 #*                   
 #* The copyright information of this software can be found in the file COPYRIGHT. 
 #*
 #**************************************************************************************************/
 # encoding: utf-8
 
+# encoding: utf-8
+
+# encoding: utf-8
+
 from subprocess import call
 import os
 
 BOSIM_DEFAULT_COPYRIGHT_MESSAGE='The copyright information of this software can be found in the file COPYRIGHT.'
-BOSIM_DEFAULT_WEBSITE='https://eexu.home.ece.ust.hk/'
+BOSIM_DEFAULT_WEBSITE='https://personal.hkust-gz.edu.cn/jiangxu/BOSIM.html'
 
 def toList(arg):
     return arg if type(arg) == list else [arg,]

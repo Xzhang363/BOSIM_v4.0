@@ -25,3 +25,4 @@ data/MZ/Bell-4mm-40G/spectrum.h5
 debug_script.py
 *.h5
 .qoder
+tools/

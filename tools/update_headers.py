@@ -24,10 +24,10 @@ NEW_HEADER_PY = """#/***********************************************************
 #* File Developer:   Xuanqi Chen (HKUST) 
 #*                   
 #* Software:         BOSIM Basic Optical Switch Integration Model 
-#* Software Version: 3.0 
+#* Software Version: 4.0 
 #* Author:           Xuanqi Chen (HKUST),  Jiang Xu (HKUST(GZ)) 
 #*                   
-#* Past Members:     Xianqing Zhang (HKUST(GZ)), Yuxiang Fu (HKUST), Yi-Shing Chang (Intel), Jiang Xu (HKUST(GZ)) , Jun Feng (HKUST), Jiaxu Zhang (HKUST), Shixi Chen (HKUST)
+#* Past Members:     Xianqing Zhang (HKUST(GZ)), Yuxiang Fu (HKUST), Yi-Shing Chang (Intel), Jun Feng (HKUST), Jiaxu Zhang (HKUST), Shixi Chen (HKUST)
 #*                   
 #* Website:          https://personal.hkust-gz.edu.cn/jiangxu/BOSIM.html
 #*                   
@@ -128,10 +128,7 @@ def update_python_header(path: Path) -> bool:
     new_lines.append(new_header + "\n")
     new_lines.extend(lines[h_end:])
 
-    backup = path.with_suffix(path.suffix + ".bak_orig_header")
-    if not backup.exists():
-        backup.write_text(text, encoding="utf-8")
-
+    # No extra backup file; rely on git history.
     path.write_text("".join(new_lines), encoding="utf-8")
     return True
 
