@@ -19,19 +19,17 @@ from pathlib import Path
 REPO_ROOT = Path(__file__).resolve().parents[1]
 
 NEW_HEADER_PY = """#/***************************************************************************************************
-#* File Name:        {file_name} 
-#*                   
-#* File Developer:   Xuanqi Chen (HKUST) 
-#*                   
-#* Software:         BOSIM Basic Optical Switch Integration Model 
-#* Software Version: 4.0 
-#* Author:           Xuanqi Chen (HKUST),  Jiang Xu (HKUST(GZ)) 
-#*                   
-#* Past Members:     Xianqing Zhang (HKUST(GZ)), Yuxiang Fu (HKUST), Yi-Shing Chang (Intel), Jun Feng (HKUST), Jiaxu Zhang (HKUST), Shixi Chen (HKUST)
-#*                   
-#* Website:          https://personal.hkust-gz.edu.cn/jiangxu/BOSIM.html
-#*                   
-#* The copyright information of this software can be found in the file COPYRIGHT. 
+#* File Name:        {file_name}
+#*
+#* File Developer:   Xuanqi Chen
+#*
+#* Software:         BOSIM Basic Optical Switch Integration Model
+#* Software Version: 4.0
+#* Author:           Xuanqi Chen, Jiang Xu
+#*
+#* Past Members:     Xianqing Zhang, Yuxiang Fu, Yi-Shing Chang, Jun Feng, Jiaxu Zhang, Shixi Chen
+#*
+#* The copyright information of this software can be found in the file LICENSE.
 #*
 #**************************************************************************************************/
 # encoding: utf-8
@@ -120,6 +118,14 @@ def update_python_header(path: Path) -> bool:
 
     h_start += start_idx
     h_end += start_idx
+
+    # Consume extra encoding/empty lines after h_end
+    while h_end < len(lines):
+        line = lines[h_end].strip()
+        if not line or line.startswith("# encoding:") or line.startswith("# -*- coding:"):
+            h_end += 1
+        else:
+            break
 
     new_header = NEW_HEADER_PY.format(file_name=path.name)
     new_lines = []

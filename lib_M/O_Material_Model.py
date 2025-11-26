@@ -1,25 +1,20 @@
 #!/usr/bin/env python
 #/***************************************************************************************************
-#* File Name:        O_Material_Model.py 
-#*                   
-#* File Developer:   Xuanqi Chen (HKUST) 
-#*                   
-#* Software:         BOSIM Basic Optical Switch Integration Model 
-#* Software Version: 4.0 
-#* Author:           Xuanqi Chen (HKUST),  Jiang Xu (HKUST(GZ)) 
-#*                   
-#* Past Members:     Xianqing Zhang (HKUST(GZ)), Yuxiang Fu (HKUST), Yi-Shing Chang (Intel), Jun Feng (HKUST), Jiaxu Zhang (HKUST), Shixi Chen (HKUST)
-#*                   
-#* Website:          https://personal.hkust-gz.edu.cn/jiangxu/BOSIM.html
-#*                   
-#* The copyright information of this software can be found in the file COPYRIGHT. 
+#* File Name:        O_Material_Model.py
+#*
+#* File Developer:   Xuanqi Chen
+#*
+#* Software:         BOSIM Basic Optical Switch Integration Model
+#* Software Version: 4.0
+#* Author:           Xuanqi Chen, Jiang Xu
+#*
+#* Past Members:     Xianqing Zhang, Yuxiang Fu, Yi-Shing Chang, Jun Feng, Jiaxu Zhang, Shixi Chen
+#*
+#* The copyright information of this software can be found in the file LICENSE.
 #*
 #**************************************************************************************************/
 # encoding: utf-8
 
-# encoding: utf-8
-
-# encoding: utf-8
 # 1.55um
 # Δn = Δn_e + Δn_h = −[8.8 × 10^-22 × Δn_e + 8.5 × 10^-18 × (Δn_h)^0.8 ]
 # Δα = Δα_e + Δα_h = 8.5 × 10^-18 × Δn_e + 6.0 × 10^-18 × Δn_h

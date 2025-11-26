@@ -1,24 +1,18 @@
 #!/usr/bin/env python
 #/***************************************************************************************************
-#* File Name:        release.py 
-#*                   
-#* File Developer:   Xuanqi Chen (HKUST) 
-#*                   
-#* Software:         BOSIM Basic Optical Switch Integration Model 
-#* Software Version: 4.0 
-#* Author:           Xuanqi Chen (HKUST),  Jiang Xu (HKUST(GZ)) 
-#*                   
-#* Past Members:     Xianqing Zhang (HKUST(GZ)), Yuxiang Fu (HKUST), Yi-Shing Chang (Intel), Jun Feng (HKUST), Jiaxu Zhang (HKUST), Shixi Chen (HKUST)
-#*                   
-#* Website:          https://personal.hkust-gz.edu.cn/jiangxu/BOSIM.html
-#*                   
-#* The copyright information of this software can be found in the file COPYRIGHT. 
+#* File Name:        release.py
+#*
+#* File Developer:   Xuanqi Chen
+#*
+#* Software:         BOSIM Basic Optical Switch Integration Model
+#* Software Version: 4.0
+#* Author:           Xuanqi Chen, Jiang Xu
+#*
+#* Past Members:     Xianqing Zhang, Yuxiang Fu, Yi-Shing Chang, Jun Feng, Jiaxu Zhang, Shixi Chen
+#*
+#* The copyright information of this software can be found in the file LICENSE.
 #*
 #**************************************************************************************************/
-# encoding: utf-8
-
-# encoding: utf-8
-
 # encoding: utf-8
 
 import os
