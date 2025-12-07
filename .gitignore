@@ -29,3 +29,9 @@ debug_script.py
 tools/
 *.o
 *.so
+
+# IDE & Tools
+.vscode/
+.idea/
+.qoder/
+.pytest_cache/
