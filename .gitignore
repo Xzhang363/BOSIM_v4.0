@@ -3,6 +3,7 @@
 
 # 缓存目录
 __pycache__/
+.ipynb_checkpoints/
 
 # 虚拟环境目录
 venv/
@@ -19,7 +20,7 @@ venv/
 # 忽略pdf输出文件
 *.pdf
 # 忽略 Demo 脚本
-# Demo.py
+Demo.py
 data/MZ/PN-MZI/spectrum.h5
 data/MZ/Bell-4mm-40G/spectrum.h5
 debug_script.py
