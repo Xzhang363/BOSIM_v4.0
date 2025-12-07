@@ -1,6 +1,6 @@
 # BOSIM: Basic Optical Switching Integration Model
 
-Electro-optical co-simulation platform for silicon photonic switches. SPICE-compatible framework for PN/PIN/MIS phase shifters with transient and steady-state analysis.
+Electro-optical co-simulation platform for silicon photonic switches. SPICE-compatible framework for PN/PIN phase shifters with transient and steady-state analysis.
 
 **Version 4.0** (Nov. 2025) | Maintained by AI System Lab, HKUST(GZ)
 
@@ -48,8 +48,6 @@ conda create -n bosim python=3.11
 conda activate bosim
 pip install -r requirements.txt
 ```
-
-**Optional dependencies**: FEniCS + mshr for regenerating impulse matrices (advanced users)
 
 ## Configuration Management
 
@@ -136,7 +134,7 @@ bosim.MR.spectrum()    # Wavelength sweep at different voltages
 </p>
 
 <p align="center">
-  <img src="docs/image/MR/MR-risefall_0000.png" alt="MR Waveform" width="30%"/>
+  <img src="docs/image/MR/MR-risefall_0000.png" alt="MR Waveform" width="50%"/>
   <br>
   <em>Figure 3: Electrical drive and optical response waveforms</em>
 </p>
@@ -188,7 +186,7 @@ bosim.MZI.modulator()  # Complete electro-optical analysis (waveform, eye diagra
 </p>
 
 <p align="center">
-  <img src="docs/image/MZI/measure_plot_risefall_0000.png" alt="MZI Waveform" width="30%"/>
+  <img src="docs/image/MZI/measure_plot_risefall_0000.png" alt="MZI Waveform" width="50%"/>
   <br>
   <em>Figure 8: Electrical drive and optical response waveforms</em>
 </p>
@@ -249,9 +247,9 @@ See `BOSIMManual_v3.pdf` for:
 
 ## License
 
-BSD-3-Clause. Copyright (c) 2016–2025 HKUST and HKUST(GZ). 
+Copyright (c) 2016–2025 Jiang Xu.
 
-Originally developed at HKUST, currently maintained by AI System Lab at HKUST(GZ). See `LICENSE` file for full terms.
+See `LICENSE` file for full terms.
 
 ## Contributing
 

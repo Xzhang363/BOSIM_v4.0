@@ -40,7 +40,7 @@ install:
 	cd Metric && make clean && make -j8 FILE=wpneim-p.cpp && mv wpneim-p.exe ../EIM
 	cd Metric && make clean && make -j8 FILE=wgeim.cpp && mv wgeim.exe ../EIM
 	# choose the data file
-	cd data && rm -f temp && ln -s MZ/PIN-MZI temp
+	cd data && rm -rf temp && ln -s MR/PN-MR temp
 	@echo
 	@echo "You have successfully installed BOSIM!"
 
